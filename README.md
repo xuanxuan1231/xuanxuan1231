@@ -1,10 +1,10 @@
 ### Hi there 👋
 Welcome to my github profile.  
-I am a student in China, and interested in building websites.  
+I am a Chinese student who can build websites and also knows a bit of C++, C#, and Python. I am currently rebuilding RandPicker using Avalonia.
 
-### 你好 👋
-欢迎来到我的 GitHub 主页。  
-我是一名中国的学生，~~脑子有点问题但~~爱搞网站
+### 泥嚎 👋
+芝士我的 GitHub 主页。  
+我是一名中国的学生，会做网站，也会点 C++、C#、Python。现在在用 Avalonia 重构 RandPicker。
 
 
 [![xuanxuan1231's GitHub stats](https://github-readme-stats.vercel.app/api?username=xuanxuan1231)](https://github.com/xuanxuan1231)
