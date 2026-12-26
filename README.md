@@ -8,9 +8,9 @@
 <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=python,pycharm,kotlin,idea,flutter,vscode" />
+      srcset="https://skillicons.dev/icons?i=python%2Cpycharm%2Ckotlin%2Cktor%2Cidea%2Cflutter%2Cvscode%2Cvscodium%2Clinux%2Carch%2Cdiscord%2Cgithub%2Ccloudflare&theme=dark" />
     <img
-      src="https://skillicons.dev/icons?i=python,pycharm,kotlin,idea,flutter,vscode&theme=light" />
+      src="https://skillicons.dev/icons?i=python,pycharm,kotlin,ktor,idea,flutter,vscode,vscodium,linux,arch,discord,github,cloudflare&theme=light" />
 </picture>
 
 ##
